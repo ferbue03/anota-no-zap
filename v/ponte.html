@@ -1,0 +1,4 @@
+<!doctype html><meta charset="utf-8"><title>ponte</title><body>enviando...<script>
+(async()=>{const q=new URLSearchParams(location.search);const f=q.get('f');const r=await fetch(f);const b=await r.blob();
+window.opener&&window.opener.postMessage({tipo:'video-anz',nome:q.get('n'),blob:b},'https://adsmanager.facebook.com');document.body.textContent='enviado '+b.size;})();
+</script>
